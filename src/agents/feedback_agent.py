@@ -234,7 +234,10 @@ class FeedbackAgent:
         if errors:
             summary_parts.append(f"Errors ({len(errors)}):")
             for err in errors[:5]:
-                summary_parts.append(f"  - {err.get('message', str(err))[:200]}")
+                if isinstance(err, dict):
+                    summary_parts.append(f"  - {err.get('message', str(err))[:200]}")
+                else:
+                    summary_parts.append(f"  - {str(err)[:200]}")
 
         # Retries
         retries = execution_trace.get("retries", [])
