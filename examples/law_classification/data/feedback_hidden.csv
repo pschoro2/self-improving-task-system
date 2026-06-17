@@ -1,7 +1,7 @@
 id,text,label
 feedback_hidden_contract_004,"The lessee failed to pay monthly rent as stipulated in the lease agreement, remaining in arrears for 15 months despite repeated written demands.",Contract
 feedback_hidden_property_000,"A neighbor erected a fence that encroached 1.4 feet onto the adjoining property, contrary to the established boundary survey.",Property
-feedback_hidden_property_003,"An easement dispute arose when a landowner blocked a pathway that had been used for access by adjoining owners for over twenty years.",Property
+feedback_hidden_property_003,An easement dispute arose when a landowner blocked a pathway that had been used for access by adjoining owners for over twenty years.,Property
 feedback_hidden_property_005,"A landlord refused to return a security deposit after a tenant vacated, despite the premises being left in good condition per the inventory check.",Property
 feedback_hidden_property_002,"Water from an upstream property consistently flooded a downstream property, damaging structures and land over multiple seasons.",Property
 feedback_hidden_criminal_001,"A defendant was found to have distributed counterfeit currency, with evidence of possession of specialized printing equipment.",Criminal
@@ -10,11 +10,11 @@ feedback_hidden_contract_000,"An employment agreement was terminated before the 
 feedback_hidden_tort_007,"A dog owner failed to control their animal, which attacked a neighbor in a public park causing injuries.",Tort
 feedback_hidden_tort_006,"A manufacturer sold a defective product that caused injury to the consumer, who was using the product as intended.",Tort
 feedback_hidden_criminal_000,"A person unlawfully entered a residential dwelling at night with intent to steal property, waking the occupants.",Criminal
-feedback_hidden_contract_005,"A supplier failed to deliver raw materials conforming to the quality specifications set out in the purchase order.",Contract
+feedback_hidden_contract_005,A supplier failed to deliver raw materials conforming to the quality specifications set out in the purchase order.,Contract
 feedback_hidden_tort_002,"A building contractor installed faulty electrical wiring, leading to a fire that damaged adjacent properties.",Tort
 feedback_hidden_property_001,"A neighbor erected a fence that encroached 1.6 feet onto the adjoining property, contrary to the established boundary survey.",Property
 feedback_hidden_tort_000,"A motorist ran a red light and collided with a pedestrian crossing at a designated crosswalk, causing injuries requiring hospitalization.",Tort
-feedback_hidden_tort_003,"A professional accountant provided negligent advice that caused their client significant financial losses.",Tort
+feedback_hidden_tort_003,A professional accountant provided negligent advice that caused their client significant financial losses.,Tort
 feedback_hidden_contract_001,"The seller misrepresented the condition of the vehicle in the purchase agreement, which the buyer discovered after the sale was completed.",Contract
 feedback_hidden_criminal_003,"A person made credible threats of violence against a public official through electronic communications, causing reasonable fear.",Criminal
 feedback_hidden_tort_001,"A dog owner failed to control their animal, which attacked a neighbor in a public park causing injuries.",Tort
@@ -28,4 +28,54 @@ feedback_hidden_criminal_006,"A person unlawfully entered a residential dwelling
 feedback_hidden_property_004,"A homeowner constructed an extension without obtaining the required planning permission, in violation of local zoning regulations.",Property
 feedback_hidden_tort_004,"A motorist ran a red light and collided with a pedestrian crossing at a designated crosswalk, causing injuries requiring hospitalization.",Tort
 feedback_hidden_criminal_005,"An individual was found in possession of controlled substances without a valid prescription, in quantities consistent with personal distribution.",Criminal
-feedback_hidden_criminal_002,"Documents were found to contain forged signatures used to transfer funds from multiple victim accounts.",Criminal
+feedback_hidden_criminal_002,Documents were found to contain forged signatures used to transfer funds from multiple victim accounts.,Criminal
+feedback_hidden_contract_107,"A software developer agreed to deliver a custom inventory management system for a retailer by June 1, but the developer failed to complete the work, leading the retailer to hire another firm at a higher cost.",Contract
+feedback_hidden_contract_108,"A homeowner hired a landscaping company to install a patio for $5,000, with payment due upon completion. After the work was finished, the homeowner refused to",Contract
+feedback_hidden_contract_109,"A custom furniture maker filed suit against a hotel chain after the chain refused to pay for a specially designed lobby table, claiming the finish didn't match the sample, though the contract did",Contract
+feedback_hidden_contract_110,"A homeowner paid a roofing company $5,000 upfront to replace a damaged roof, but the company never started the work and then refused to refund the deposit.",Contract
+feedback_hidden_contract_111,"A freelance graphic designer agreed to create a logo for a startup, but the startup refused to pay after receiving the final files, citing dissatisfaction with the color scheme that was not specified in their written agreement.",Contract
+feedback_hidden_contract_112,"A homeowner hired a contractor to install a new roof for $8,000, but after paying a $2,000 deposit, the contractor never started the work and refused to refund the money.",Contract
+feedback_hidden_contract_113,"A homeowner hired a roofer to replace the shingles by November 1st, but the roofer did not start until December, so the homeowner sued for failing to perform as promised.",Contract
+feedback_hidden_contract_114,"After Promenade Properties declined to pay the full renovation fee, the contractor sued, arguing that the agreed-upon scope of work had been completed per their signed agreement.",Contract
+feedback_hidden_contract_115,"A freelance photographer agreed to deliver 50 edited photos to a wedding planner by a specified date, but the planner failed to make the initial payment outlined in their signed agreement.",Contract
+feedback_hidden_contract_116,"A homeowner hired a local contractor to remodel a kitchen for a fixed price of $25,000, but after completing the demolition, the contractor demanded an additional $10,",Contract
+feedback_hidden_contract_117,"A freelance graphic designer agreed to create a logo for a startup in exchange for $2,000, but after delivering the final design, the startup refused to pay, claiming the logo was not what they had envisioned.",Contract
+feedback_hidden_contract_118,"A homeowner hired a local contractor to renovate her kitchen by June 1st for $15,000, but the contractor failed to start work until July, and the homeowner sued for breach of the agreed timeline.",Contract
+feedback_hidden_tort_119,"After a heated argument at a neighborhood block party, Mark threw a full beer can at Linda's head, causing a concussion and several months of headaches.",Tort
+feedback_hidden_tort_120,"During a routine traffic stop, a police officer used excessive force, fracturing a driver's jaw. The driver subsequently brought a civil action for battery and negligence.",Tort
+feedback_hidden_tort_121,"A pedestrian was struck by a bicycle whose rider failed to brake at a crosswalk, leaving the individual with a fractured wrist and requiring emergency surgery.",Tort
+feedback_hidden_tort_122,A jogger tripped on a raised sidewalk slab that the city had,Tort
+feedback_hidden_tort_123,"During a charity run, a volunteer tripped over an unmarked extension cord stretched across the path by the event organizers, breaking her ankle",Tort
+feedback_hidden_tort_124,"A babysitter left a toddler unattended near an unfenced swimming pool, and the child fell in and suffered serious injuries.",Tort
+feedback_hidden_tort_125,"A homeowner sued a landscaping contractor after the contractor's employee accidentally drove a lawnmower through the homeowner's prize-winning rose garden, destroying the plants and causing several thousand dollars in",Tort
+feedback_hidden_tort_126,"A delivery driver ran a red light and struck a pedestrian in the crosswalk, causing severe leg fractures and medical expenses.",Tort
+feedback_hidden_tort_127,"A homeowner slipped on an unshoveled icy walkway outside a neighbor's house, breaking her wrist; she now sues the neighbor for failing to clear the ice, alleging negligence.",Tort
+feedback_hidden_tort_128,"During a rainstorm, a delivery driver slipped on a wet patch near the entrance of a grocery store, which had no warning signs, and broke his ankle, later suing the store for negligence in failing to maintain a safe premises for visitors.",Tort
+feedback_hidden_tort_129,"During a routine dental procedure, the dentist accidentally severed a nerve in the patient's jaw, leading to permanent numbness and pain, which the patient claims resulted from the dentist's failure to follow standard care protocols.",Tort
+feedback_hidden_tort_130,"A homeowner sued her neighbor after the neighbor's large tree branch fell during a storm, crashing through her roof and destroying her kitchen, despite the neighbor having been warned three months earlier that the branch was rotting and dangerous.",Tort
+feedback_hidden_criminal_131,"During a routine traffic stop, an off-duty police officer discovered a duffel bag in the suspect's trunk containing multiple bags of cocaine and a loaded handgun with a scratched-off serial number.",Criminal
+feedback_hidden_criminal_132,A man was arrested after security cameras captured him smashing a store window and stealing,Criminal
+feedback_hidden_criminal_133,"A store manager discovered an employee had been skimming cash from the register over several months, leading to an arrest for theft.",Criminal
+feedback_hidden_criminal_134,"During a routine traffic stop, an off-duty police officer discovered a loaded firearm and several bags of a white powder in the glove compartment of a sedan whose driver had run a red light.",Criminal
+feedback_hidden_criminal_135,"During a routine traffic stop, police discovered a cache of illegal firearms and narcotics in the trunk of Jason's sedan, leading to charges of drug trafficking and weapons possession.",Criminal
+feedback_hidden_criminal_136,"During a late-night shift at a convenience store, an individual threatened the cashier with a knife and demanded money from the register, then fled with the cash.",Criminal
+feedback_hidden_criminal_137,"During a heated argument at a downtown bar, a patron pulled a knife and stabbed another customer in the chest, resulting in the victim's death before police arrived.",Criminal
+feedback_hidden_criminal_138,"A delivery driver was arrested after police found a large quantity of stolen electronics in his van, which he admitted to taking from several residential porches during his route.",Criminal
+feedback_hidden_criminal_139,"A delivery driver was arrested after dashboard camera footage showed him intentionally swerving into a group of pedestrians, seriously injuring two people, as retaliation for a earlier road-rage argument.",Criminal
+feedback_hidden_criminal_140,"After a high-speed chase, the driver was arrested for fleeing police and possessing a stolen vehicle.",Criminal
+feedback_hidden_criminal_141,"During a heated argument over a parking spot, Maria slashed the tires of her neighbor's car and spray-painted obscenities on",Criminal
+feedback_hidden_criminal_142,"A store employee was caught on surveillance camera stealing cash from the register over several weeks, resulting in charges of embezzlement and petty theft. I",Criminal
+feedback_hidden_criminal_143,A delivery driver was arrested after police found stolen electronics and a firearm in their vehicle during a traffic stop for running a red light.,Criminal
+feedback_hidden_property_144,"A tenant refused to leave the apartment after the lease expired, and the landlord filed a legal action to regain possession of the property.",Property
+feedback_hidden_property_145,"A rancher discovered that a neighboring developer had built a fence extending three feet onto his deeded land, blocking access to a seasonal creek.",Property
+feedback_hidden_property_146,"After inheriting a lakeside cabin, a dispute arose between siblings over whether one brother's long-term use of the dock granted him an easement by prescription, preventing the other from building a new boathouse.",Property
+feedback_hidden_property_147,"A homeowner discovered that her neighbor had built a fence that extended three feet onto her land, blocking access to her backyard.",Property
+feedback_hidden_property_148,"A homeowner discovered that their neighbor had built a fence extending three feet onto their land, blocking access to their backyard.",Property
+feedback_hidden_property_149,"A woman who had been maintaining a vacant lot for two decades, planting gardens and paying taxes, filed a quiet title action to claim ownership through adverse possession after the original owner tried to sell the land.",Property
+feedback_hidden_property_150,"A local business owner discovered that the city had mistakenly paved a parking lot over a strip of land that belonged to his commercial property, leading to a lawsuit over boundary rights and encroachment.",Property
+feedback_hidden_property_151,"A land survey revealed that a neighbor's new garage extended three feet over the property line, and the homeowner is now seeking its removal.",Property
+feedback_hidden_property_152,A homeowner sued their neighbor after the neighbor's newly installed fence encroached three feet onto the homeowner's side of the surveyed property line.,Property
+feedback_hidden_property_153,"After years of paying rent on a downtown apartment, the tenant discovered that the landlord had been leasing the unit without a valid certificate of occupancy, leading to a dispute over the legality of the lease and the tenant's right to remain.",Property
+feedback_hidden_property_154,"A landowner erected a fence that encroached three feet onto a neighbor's lot, blocking access to a shared driveway, leading to a lawsuit over boundary rights and adverse possession.",Property
+feedback_hidden_property_155,"A landowner discovered that their neighbor had built a garage extending two feet across the property line, and when confronted, the neighbor claimed they had acquired the strip through continuous use for the past fifteen years.",Property
+feedback_hidden_property_156,"The homeowners sued their neighbor after he erected a fence that encroached three feet onto their side of the property line, blocking access to their backyard and claiming adverse possession of the narrow strip.",Property

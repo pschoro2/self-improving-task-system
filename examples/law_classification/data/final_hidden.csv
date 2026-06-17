@@ -49,3 +49,33 @@ final_hidden_criminal_001,"A defendant was found to have distributed counterfeit
 final_hidden_contract_002,"The insurer denied a claim that clearly fell within the coverage terms of the insurance policy, without providing a valid reason.",Contract
 final_hidden_property_000,"A property owner's tree fell on a neighbor's house during a storm, raising questions of liability and boundary ownership.",Property
 final_hidden_contract_005,"A supplier failed to deliver raw materials conforming to the quality specifications set out in the purchase order.",Contract
+final_hidden_contract_051,"A landlord refused to return a security deposit, claiming the tenant caused damages that were actually pre-existing wear and tear.",Contract
+final_hidden_contract_052,"A software development firm failed to deliver a customer management system that met the functionality described in the service agreement.",Contract
+final_hidden_contract_053,"An advertising agency sought payment under a retainer agreement after the client canceled the campaign midway through the contracted period.",Contract
+final_hidden_contract_054,"A construction company withheld payment to a plumbing subcontractor, alleging the installation violated the technical specifications of the prime contract.",Contract
+final_hidden_contract_055,"A wedding photographer demanded payment after the couple cancelled their event, invoking the non-refundable deposit clause in their booking agreement.",Contract
+final_hidden_contract_056,"A distributor claimed breach of an exclusivity agreement when the manufacturer sold directly to retail buyers in the same territory.",Contract
+final_hidden_tort_060,"A patient developed a severe allergic reaction after a nurse administered an antibiotic that the hospital records showed the patient was documented to be allergic to.",Tort
+final_hidden_tort_061,"A cyclist was thrown from their bicycle after hitting a pothole the city knew about but failed to repair for six months.",Tort
+final_hidden_tort_062,"A nursing home resident developed pressure ulcers after staff neglected to reposition her as required by the care plan.",Tort
+final_hidden_tort_063,"A bar served alcohol to an obviously intoxicated patron who later caused a collision that injured a passenger in another vehicle.",Tort
+final_hidden_tort_064,"An amusement park ride operator failed to secure a safety harness, resulting in a rider being partially ejected during operation.",Tort
+final_hidden_tort_065,"A veterinarian administered the wrong dosage of anesthesia during a routine procedure, causing permanent harm to the animal.",Tort
+final_hidden_tort_066,"A hotel guest slipped in a bathroom where housekeeping had failed to place a warning sign on a recently mopped and wet floor.",Tort
+final_hidden_tort_067,"A warehouse forklift operator negligently stacked pallets that later collapsed onto a passing worker, causing spinal injuries.",Tort
+final_hidden_tort_068,"Chemical runoff from a farm contaminated a neighboring property's well, rendering the drinking water unsafe for human consumption.",Tort
+final_hidden_tort_069,"A tree service improperly cut branches that fell onto a parked vehicle during a scheduled removal operation.",Tort
+final_hidden_criminal_070,"A store employee was caught on video transferring merchandise to her bag during closing hours on three separate occasions.",Criminal
+final_hidden_criminal_071,"An individual created a fraudulent charity website and solicited donations that were deposited into a personal bank account.",Criminal
+final_hidden_criminal_072,"A teenager hacked into a school district's database and altered student grades without authorization.",Criminal
+final_hidden_criminal_073,"A pharmacist was arrested for diverting schedule II controlled substances from the pharmacy inventory for personal sale.",Criminal
+final_hidden_criminal_074,"An employee used the company credit card to pay for personal vacations over a two-year period without employer authorization.",Criminal
+final_hidden_criminal_075,"A person was arrested for impersonating a police officer and collecting fines from motorists at a fake checkpoint.",Criminal
+final_hidden_criminal_076,"A defendant was charged after being found in possession of documents containing another person's social security and banking details.",Criminal
+final_hidden_property_080,"A homeowner built a driveway extension that encroached onto the adjacent neighbor's parcel by approximately four feet.",Property
+final_hidden_property_081,"A tenant stopped paying rent and refused to vacate the premises after the lease was lawfully terminated for repeated violations.",Property
+final_hidden_property_082,"A landowner asserted an easement by prescription after using a path across neighboring land openly and continuously for fifteen years.",Property
+final_hidden_property_083,"Neighbors disputed the true location of a boundary fence after a recent survey indicated the existing fence was inside one parcel by six feet.",Property
+final_hidden_property_084,"A co-owner filed suit after the other co-owner leased the jointly owned commercial unit to a tenant without consent or revenue-sharing.",Property
+final_hidden_property_085,"A homeowner challenged a newly enacted zoning ordinance that would prohibit short-term rentals in a residential neighborhood.",Property
+final_hidden_property_086,"A commercial tenant contested a landlord's refusal to approve an assignment of the lease to a proposed subtenant.",Property

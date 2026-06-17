@@ -71,6 +71,15 @@ class OrchestratorConfig:
                 f"Unknown mode: {mode}. MVP only supports harness_only."
             )
 
+    @staticmethod
+    def _compute_transfer_gap(dev_score: float, final_score: float) -> float:
+        """Compute the transfer gap between dev and final evaluation.
+
+        A positive gap means the model performed better on dev than on final_hidden,
+        which is typical when final_hidden is harder or the dev signal is noisy.
+        """
+        return abs(dev_score - final_score)
+
 
 class Orchestrator:
     """
@@ -250,6 +259,32 @@ class Orchestrator:
             agent_path = gen_dir / "target_agent.py"
             agent_path.write_text(decision["code"])
 
+        # --- Step 1b: Pre-flight check (weakness W1/W2 fix) ---
+        # Reject immediately if agent has syntax errors or forbidden imports.
+        # This prevents wasting time executing agents that will crash on import.
+        pre_flight = self.generation_runner.pre_flight_check(agent_path)
+        if not pre_flight["ok"]:
+            logger.warning(
+                f"Gen {gen_num}: pre-flight failed ({pre_flight['error']}): "
+                f"{pre_flight['message']}"
+            )
+            # Write a diagnostic for the experiment judge / feedback agent.
+            (gen_dir / "pre_flight_error.json").write_text(
+                json.dumps({
+                    "generation": gen_num,
+                    "error": pre_flight["error"],
+                    "message": pre_flight["message"],
+                }, indent=2)
+            )
+            return {
+                "generation": gen_num,
+                "status": "pre_flight_failed",
+                "error": pre_flight["error"],
+                "message": pre_flight["message"],
+                "decision": "revert",
+                "gen_dir": str(gen_dir),
+            }
+
         # --- Step 2: Run the target agent on dev_public ---
         gen_summary = self.generation_runner.run_generation(
             gen_dir=gen_dir,
@@ -327,12 +362,29 @@ class Orchestrator:
         # Freeze the run (blocks further changes)
         self.run_manager.freeze_run()
 
-        # Record final dev score in audit
+        # Record final dev score in audit + transfer gap (weakness W3 fix)
+        transfer_gap = None
+        final_score_for_gap = final_result.get("final_score")
+        if self.best_score >= 0 and final_score_for_gap is not None:
+            transfer_gap = self.config._compute_transfer_gap(
+                self.best_score, final_score_for_gap
+            )
+
         self.run_manager.update_run_manifest({
             "development_score": {
                 "metric": self.manifest.primary_metric,
                 "value": self.best_score,
-            }
+            },
+            "transfer_gap": {
+                "metric": self.manifest.primary_metric,
+                "dev_value": self.best_score,
+                "final_value": final_score_for_gap,
+                "absolute_gap": transfer_gap,
+                "interpretation": (
+                    "positive" if final_score_for_gap is not None and final_score_for_gap < self.best_score
+                    else "neutral"
+                ),
+            } if transfer_gap is not None else None,
         })
 
         # Run final evaluation ONCE

@@ -2,20 +2,20 @@ id,text,label
 dev_public_criminal_006,"A person made credible threats of violence against a public official through electronic communications, causing reasonable fear.",Criminal
 dev_public_property_005,"A homeowner constructed an extension without obtaining the required planning permission, in violation of local zoning regulations.",Property
 dev_public_tort_009,"An employer failed to provide adequate safety equipment, leading to a workplace injury that could have been prevented.",Tort
-dev_public_property_006,"An easement dispute arose when a landowner blocked a pathway that had been used for access by adjoining owners for over twenty years.",Property
-dev_public_property_009,"A boundary dispute arose over the ownership of a strip of land that had been used by one party for parking for a decade.",Property
+dev_public_property_006,An easement dispute arose when a landowner blocked a pathway that had been used for access by adjoining owners for over twenty years.,Property
+dev_public_property_009,A boundary dispute arose over the ownership of a strip of land that had been used by one party for parking for a decade.,Property
 dev_public_contract_005,"The seller misrepresented the condition of the vehicle in the purchase agreement, which the buyer discovered after the sale was completed.",Contract
 dev_public_property_004,"A co-owner attempted to sell joint property without the consent of the other co-owners, raising questions of title and authority.",Property
-dev_public_criminal_003,"A suspect was identified through forensic evidence as the perpetrator of an assault causing grievous bodily harm.",Criminal
-dev_public_criminal_001,"A suspect was identified through forensic evidence as the perpetrator of an assault causing grievous bodily harm.",Criminal
+dev_public_criminal_003,A suspect was identified through forensic evidence as the perpetrator of an assault causing grievous bodily harm.,Criminal
+dev_public_criminal_001,A suspect was identified through forensic evidence as the perpetrator of an assault causing grievous bodily harm.,Criminal
 dev_public_tort_008,"A company negligently discharged pollutants into a river, causing damage to nearby agricultural land and livestock.",Tort
 dev_public_tort_002,"A doctor failed to obtain informed consent before performing a surgical procedure, resulting in complications for the patient.",Tort
-dev_public_contract_002,"A partnership agreement was violated when one partner withdrew capital contributions without notice or consent.",Contract
-dev_public_criminal_004,"Documents were found to contain forged signatures used to transfer funds from multiple victim accounts.",Criminal
+dev_public_contract_002,A partnership agreement was violated when one partner withdrew capital contributions without notice or consent.,Contract
+dev_public_criminal_004,Documents were found to contain forged signatures used to transfer funds from multiple victim accounts.,Criminal
 dev_public_contract_008,"A software development contractor failed to deliver the agreed-upon system by the contractual deadline, breaching the service-level terms.",Contract
 dev_public_property_007,"A neighbor erected a fence that encroached 3.3 feet onto the adjoining property, contrary to the established boundary survey.",Property
 dev_public_tort_003,"A doctor failed to obtain informed consent before performing a surgical procedure, resulting in complications for the patient.",Tort
-dev_public_criminal_000,"A group of individuals conspired to defraud investors in a scheme involving fictitious investment opportunities.",Criminal
+dev_public_criminal_000,A group of individuals conspired to defraud investors in a scheme involving fictitious investment opportunities.,Criminal
 dev_public_tort_000,"A doctor failed to obtain informed consent before performing a surgical procedure, resulting in complications for the patient.",Tort
 dev_public_property_000,"A co-owner attempted to sell joint property without the consent of the other co-owners, raising questions of title and authority.",Property
 dev_public_criminal_008,"A person made credible threats of violence against a public official through electronic communications, causing reasonable fear.",Criminal
@@ -32,10 +32,50 @@ dev_public_criminal_002,"An individual was found in possession of controlled sub
 dev_public_property_008,"A landlord refused to return a security deposit after a tenant vacated, despite the premises being left in good condition per the inventory check.",Property
 dev_public_tort_001,"A property owner failed to maintain clear walkways during winter, leading to a visitor slipping and sustaining injuries on the premises.",Tort
 dev_public_tort_004,"A dog owner failed to control their animal, which attacked a neighbor in a public park causing injuries.",Tort
-dev_public_criminal_007,"A group of individuals conspired to defraud investors in a scheme involving fictitious investment opportunities.",Criminal
+dev_public_criminal_007,A group of individuals conspired to defraud investors in a scheme involving fictitious investment opportunities.,Criminal
 dev_public_contract_006,"The insurer denied a claim that clearly fell within the coverage terms of the insurance policy, without providing a valid reason.",Contract
 dev_public_contract_000,"The insurer denied a claim that clearly fell within the coverage terms of the insurance policy, without providing a valid reason.",Contract
-dev_public_contract_009,"A franchisee failed to pay the agreed-upon royalties under the franchise agreement for two consecutive quarters.",Contract
+dev_public_contract_009,A franchisee failed to pay the agreed-upon royalties under the franchise agreement for two consecutive quarters.,Contract
 dev_public_tort_005,"A company negligently discharged pollutants into a river, causing damage to nearby agricultural land and livestock.",Tort
 dev_public_criminal_005,"A person unlawfully entered a residential dwelling at night with intent to steal property, waking the occupants.",Criminal
-dev_public_property_001,"A boundary dispute arose over the ownership of a strip of land that had been used by one party for parking for a decade.",Property
+dev_public_property_001,A boundary dispute arose over the ownership of a strip of land that had been used by one party for parking for a decade.,Property
+dev_public_contract_109,A freelance graphic designer completed a logo and branding package for a local,Contract
+dev_public_contract_110,"A wedding photographer and a bride entered a written agreement for coverage of the ceremony and reception, but the photographer failed to show up",Contract
+dev_public_contract_111,"A freelance graphic designer agreed to create a logo for a startup in exchange for $2,000, but the startup refused to pay after receiving the final files.",Contract
+dev_public_contract_112,"A small bakery ordered fifty pounds of organic flour from a supplier, but the supplier delivered conventional flour instead, forcing",Contract
+dev_public_contract_113,A freelance graphic designer entered into an agreement to produce a set of marketing materials for a local bakery by a specific deadline; when the designer delivered,Contract
+dev_public_contract_114,"A homeowner hired a roofing company to replace their shingles by November 1st, but the work was never started, leading the homeowner to sue for breach of contract.",Contract
+dev_public_contract_115,"A homeowner hired a contractor to renovate the kitchen for $25,000, but after paying a deposit, the contractor abandoned the work without completing it and refused to refund the money.",Contract
+dev_public_contract_116,"A software developer agreed to build a custom inventory system for a retail chain, but after receiving half the payment up front, the developer delivered a non-functional prototype and refused to fix the issues or refund the money.",Contract
+dev_public_contract_117,"A homeowner hired a roofing company to replace the shingles on their house for a fixed price of $8,000, but after the work was completed the homeowner refused to pay, claiming the color of the shingles did not match what was specified in the signed contract.",Contract
+dev_public_contract_118,"A homeowner hired a local roofer to replace the entire roof for $8,000, but after receiving a $4,000",Contract
+dev_public_tort_119,"After Tom’s reckless parking on a steep hill caused his unsecured truck to roll backward, it crashed through the window of Jerry’s basement apartment, shattering a glass table and injuring Jerry.",Tort
+dev_public_tort_120,"A delivery driver ran a red light and struck a pedestrian crossing legally, causing the pedestrian to suffer a broken leg and incur significant medical expenses.",Tort
+dev_public_tort_121,"During a routine dental cleaning, a patient suffered nerve damage and permanent numbness in their lower lip when the hygienist negligently applied excessive pressure with an ultrasonic scaler.",Tort
+dev_public_tort_122,"A delivery driver speeding through a residential neighborhood lost control of his van and plowed into a parked car, causing extensive damage to the vehicle and injuring the homeowner who was standing nearby.",Tort
+dev_public_tort_123,"A delivery truck driver, distracted by his phone, swerved into a bicyclist who was legally riding in the bike lane, breaking the cyclist's arm.",Tort
+dev_public_tort_124,A homeowner slipped and broke her ankle on a wet floor in a grocery store that had no warning signs despite a known leaky refrigerator.,Tort
+dev_public_tort_125,"A delivery driver, while texting on the job, ran a red light and struck a cyclist, causing the cyclist to suffer a broken leg and incur significant medical bills.",Tort
+dev_public_tort_126,"A landlord neglected to repair a known faulty staircase for months, causing a tenant to fall and suffer a fractured hip.",Tort
+dev_public_tort_127,"While crossing the street in a marked crosswalk, a cyclist was struck by a delivery truck whose driver ran a red light, resulting in the cyclist suffering a broken leg and seeking damages for",Tort
+dev_public_tort_128,"A delivery driver, distracted by a phone call, ran a stop sign and collided with a cyclist, breaking the cyclist's leg and damaging the bicycle.",Tort
+dev_public_criminal_129,Two off-duty police officers were arrested after a convenience store's security footage showed them breaking into a locked,Criminal
+dev_public_criminal_130,"During a heated argument over a parking space, Mark punched his neighbor twice in the face, causing a broken nose and a laceration that required stitches.",Criminal
+dev_public_criminal_131,"During a heated argument at a bar, Marcus threw a glass at another patron's head, causing a deep cut that required stitches.",Criminal
+dev_public_criminal_132,"During a routine traffic stop, police discovered a loaded handgun and several bags of cocaine in the driver's glove compartment, leading to charges of illegal firearm possession and drug trafficking.",Criminal
+dev_public_criminal_133,A teenager was arrested after being caught on video spray-painting obscene graffiti on a public park bench and a nearby building's outer wall.,Criminal
+dev_public_criminal_134,"A landlord collected security deposits from multiple tenants but never returned them and provided fake receipts, resulting in fraud charges.",Criminal
+dev_public_criminal_135,"During a heated argument at a downtown bar, Marcus deliberately struck another patron in the face with a glass bottle, causing severe lacerations and a fractured eye socket.",Criminal
+dev_public_criminal_136,"During a routine traffic stop, police discovered a hidden compartment in the driver's trunk containing several kilograms of cocaine, leading to felony drug trafficking charges.",Criminal
+dev_public_criminal_137,"During a heated argument in a parking lot, a man pulled out a knife and stabbed another person, resulting in serious injuries and immediate police intervention.",Criminal
+dev_public_criminal_138,"During a routine traffic stop, police discovered a loaded handgun and several bags of cocaine in the driver's glove compartment, leading to charges of illegal firearm possession and drug trafficking.",Criminal
+dev_public_property_139,"Two homeowners argued over a shared driveway that had been used by both for twenty years, with one seeking a court order to block the other's access after a fence was erected across the path.",Property
+dev_public_property_140,"A couple discovered that their neighbor had constructed a garage that extended two feet over the property line, blocking access to their backyard.",Property
+dev_public_property_141,"Two siblings inherited a lakeside cabin from their parents, but a dispute arose when one sibling built a fence that blocked the other's access to the dock, claiming exclusive ownership of the shoreline property.",Property
+dev_public_property_142,"Two neighboring landowners dispute ownership of a ten-foot-wide strip of land running along their boundary, which one claims via adverse possession after maintaining a garden there for twenty years without permission.",Property
+dev_public_property_143,"A rancher discovered that a neighboring development company had paved a road across the corner of his grazing land without permission,",Property
+dev_public_property_144,A couple purchased a lakefront cottage only to discover the neighboring resort had been,Property
+dev_public_property_145,"A farmer discovered that a neighboring developer had erected a fence extending six feet onto his land, blocking his access to a stream he had used for irrigation for twenty years.",Property
+dev_public_property_146,"During construction of a new garage, the homeowner extended the foundation two feet onto the neighboring lot, prompting the neighbor to file suit claiming trespass and encro",Property
+dev_public_property_147,"A landlord sued a tenant for refusing to vacate the apartment after the lease expired, claiming holdover tenancy and seeking possession of the unit.",Property
+dev_public_property_148,"A vineyard owner discovered a neighboring farmer had been crossing their land for years, using an unmarked path that the farmer claimed was an established right-of-way.",Property

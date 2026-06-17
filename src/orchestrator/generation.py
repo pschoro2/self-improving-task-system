@@ -8,6 +8,7 @@ and records the generation outcome.
 
 from __future__ import annotations
 
+import ast
 import csv
 import json
 import subprocess
@@ -19,6 +20,70 @@ from typing import Any
 from src.task.manifest import TaskManifest
 
 
+# ---------------------------------------------------------------------------
+# Target-agent import allowlist (weakness W1/W2 fix).
+#
+# The feedback agent is free to use any subset of these libraries but may NOT
+# introduce new dependencies. This blocks the "import sklearn" failure mode
+# that caused gen_2/gen_3 to crash on first execution in the unhardened runs.
+#
+# Rule:
+#   - All stdlib modules allowed (we trust anything that ships with Python).
+#   - Plus a curated set of runtime packages known to be installed in the
+#     target environment.
+#   - Anything else is forbidden and aborts the generation with
+#     error="forbidden_import", so the experiment judge can cleanly revert.
+# ---------------------------------------------------------------------------
+
+ALLOWED_THIRDPARTY_IMPORTS: frozenset[str] = frozenset({
+    "pandas",
+    "numpy",
+    "openai",
+    "json",     # already stdlib; listed for clarity
+})
+
+# Backwards-compatible alias for tests.
+ALLOWED_IMPORTS = ALLOWED_THIRDPARTY_IMPORTS
+
+# stdlib check: Python 3.10+ exposes sys.stdlib_module_names
+STDLIB_NAMES: frozenset[str] = frozenset(getattr(sys, "stdlib_module_names", ()))
+
+
+def _top_level_name(dotted_module: str) -> str:
+    """Return the top-level package name for a dotted import."""
+    return dotted_module.split(".", 1)[0]
+
+
+def _is_allowed_import(module_name: str) -> bool:
+    top = _top_level_name(module_name)
+    return top in STDLIB_NAMES or top in ALLOWED_THIRDPARTY_IMPORTS
+
+
+def check_imports_in_source(source: str) -> list[str]:
+    """Parse a Python source file and return the list of forbidden top-level names.
+
+    Returns an empty list if every import is in the allowlist.
+    Raises SyntaxError if the source itself is unparseable.
+    """
+    tree = ast.parse(source)
+    forbidden: list[str] = []
+    for node in ast.walk(tree):
+        if isinstance(node, ast.Import):
+            for alias in node.names:
+                name = _top_level_name(alias.name)
+                if not _is_allowed_import(alias.name):
+                    forbidden.append(name)
+        elif isinstance(node, ast.ImportFrom):
+            if node.module is None:
+                continue  # relative import within the agent
+            if node.level > 0:
+                continue  # relative import is fine
+            name = _top_level_name(node.module)
+            if not _is_allowed_import(node.module) and name not in forbidden:
+                forbidden.append(name)
+    return forbidden
+
+
 class GenerationRunner:
     """
     Executes a target agent for one generation, evaluates it,
@@ -27,6 +92,53 @@ class GenerationRunner:
 
     def __init__(self, task_manifest: TaskManifest):
         self.manifest = task_manifest
+
+    def pre_flight_check(self, target_agent_path: Path) -> dict[str, Any]:
+        """Fast, non-executing sanity check on generated target_agent.py.
+
+        Returns a dict:
+            {"ok": True}  – agent is allowed and syntactically valid, proceed.
+            {"ok": False, "error": "syntax_error"|"forbidden_import",
+                         "message": "<human-readable reason>"}
+        """
+        try:
+            source = Path(target_agent_path).read_text()
+        except OSError as e:
+            return {"ok": False, "error": "read_error", "message": str(e)}
+
+        # 1. Syntax check.
+        try:
+            ast.parse(source, filename=str(target_agent_path))
+        except SyntaxError as e:
+            return {
+                "ok": False,
+                "error": "syntax_error",
+                "message": f"L{e.lineno}:{e.offset}: {e.msg}",
+            }
+
+        # 2. Import allowlist check.
+        try:
+            forbidden = check_imports_in_source(source)
+        except SyntaxError as e:
+            return {
+                "ok": False,
+                "error": "syntax_error",
+                "message": f"L{e.lineno}:{e.offset}: {e.msg}",
+            }
+        if forbidden:
+            seen = ", ".join(sorted(set(forbidden)))
+            allowed = ", ".join(sorted(ALLOWED_THIRDPARTY_IMPORTS)) + " + stdlib"
+            return {
+                "ok": False,
+                "error": "forbidden_import",
+                "message": (
+                    f"Target agent imports {seen}, which is not in the allowlist. "
+                    f"Allowed third-party imports: {allowed}."
+                ),
+            }
+
+        return {"ok": True}
+
 
     def run_generation(
         self,

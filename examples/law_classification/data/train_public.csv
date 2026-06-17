@@ -5,41 +5,41 @@ train_public_contract_012,"An employment agreement was terminated before the agr
 train_public_criminal_017,"A defendant was found to have distributed counterfeit currency, with evidence of possession of specialized printing equipment.",Criminal
 train_public_contract_014,"Party A failed to deliver goods as specified in the written agreement dated September 16, 2023, causing financial loss to Party B who had paid in advance.",Contract
 train_public_tort_011,"A manufacturer sold a defective product that caused injury to the consumer, who was using the product as intended.",Tort
-train_public_criminal_003,"Documents were found to contain forged signatures used to transfer funds from multiple victim accounts.",Criminal
+train_public_criminal_003,Documents were found to contain forged signatures used to transfer funds from multiple victim accounts.,Criminal
 train_public_contract_002,"The insurer denied a claim that clearly fell within the coverage terms of the insurance policy, without providing a valid reason.",Contract
 train_public_contract_005,"The insurer denied a claim that clearly fell within the coverage terms of the insurance policy, without providing a valid reason.",Contract
-train_public_criminal_011,"Documents were found to contain forged signatures used to transfer funds from multiple victim accounts.",Criminal
-train_public_tort_017,"A professional accountant provided negligent advice that caused their client significant financial losses.",Tort
+train_public_criminal_011,Documents were found to contain forged signatures used to transfer funds from multiple victim accounts.,Criminal
+train_public_tort_017,A professional accountant provided negligent advice that caused their client significant financial losses.,Tort
 train_public_property_011,"A co-owner attempted to sell joint property without the consent of the other co-owners, raising questions of title and authority.",Property
 train_public_tort_000,"A doctor failed to obtain informed consent before performing a surgical procedure, resulting in complications for the patient.",Tort
 train_public_tort_001,"A building contractor installed faulty electrical wiring, leading to a fire that damaged adjacent properties.",Tort
 train_public_tort_007,"A building contractor installed faulty electrical wiring, leading to a fire that damaged adjacent properties.",Tort
 train_public_contract_001,"A software development contractor failed to deliver the agreed-upon system by the contractual deadline, breaching the service-level terms.",Contract
-train_public_property_009,"An easement dispute arose when a landowner blocked a pathway that had been used for access by adjoining owners for over twenty years.",Property
+train_public_property_009,An easement dispute arose when a landowner blocked a pathway that had been used for access by adjoining owners for over twenty years.,Property
 train_public_criminal_005,"A person unlawfully entered a residential dwelling at night with intent to steal property, waking the occupants.",Criminal
 train_public_property_007,"A tenant refused to vacate a premises after the lawful termination of the lease, requiring proceedings for possession.",Property
-train_public_tort_005,"A professional accountant provided negligent advice that caused their client significant financial losses.",Tort
+train_public_tort_005,A professional accountant provided negligent advice that caused their client significant financial losses.,Tort
 train_public_criminal_007,"A defendant was found to have distributed counterfeit currency, with evidence of possession of specialized printing equipment.",Criminal
-train_public_criminal_002,"An individual unlawfully accessed a computer system without authorization and exfiltrated sensitive personal data.",Criminal
+train_public_criminal_002,An individual unlawfully accessed a computer system without authorization and exfiltrated sensitive personal data.,Criminal
 train_public_property_003,"A landlord refused to return a security deposit after a tenant vacated, despite the premises being left in good condition per the inventory check.",Property
-train_public_criminal_015,"A suspect was identified through forensic evidence as the perpetrator of an assault causing grievous bodily harm.",Criminal
+train_public_criminal_015,A suspect was identified through forensic evidence as the perpetrator of an assault causing grievous bodily harm.,Criminal
 train_public_contract_009,"The construction contractor abandoned the project midway, in breach of the fixed-price construction contract.",Contract
 train_public_property_005,"Water from an upstream property consistently flooded a downstream property, damaging structures and land over multiple seasons.",Property
-train_public_criminal_006,"A group of individuals conspired to defraud investors in a scheme involving fictitious investment opportunities.",Criminal
-train_public_contract_017,"A franchisee failed to pay the agreed-upon royalties under the franchise agreement for two consecutive quarters.",Contract
-train_public_criminal_004,"A suspect was identified through forensic evidence as the perpetrator of an assault causing grievous bodily harm.",Criminal
+train_public_criminal_006,A group of individuals conspired to defraud investors in a scheme involving fictitious investment opportunities.,Criminal
+train_public_contract_017,A franchisee failed to pay the agreed-upon royalties under the franchise agreement for two consecutive quarters.,Contract
+train_public_criminal_004,A suspect was identified through forensic evidence as the perpetrator of an assault causing grievous bodily harm.,Criminal
 train_public_contract_003,"Party A failed to deliver goods as specified in the written agreement dated July 10, 2020, causing financial loss to Party B who had paid in advance.",Contract
-train_public_criminal_001,"A group of individuals conspired to defraud investors in a scheme involving fictitious investment opportunities.",Criminal
+train_public_criminal_001,A group of individuals conspired to defraud investors in a scheme involving fictitious investment opportunities.,Criminal
 train_public_contract_007,"A software development contractor failed to deliver the agreed-upon system by the contractual deadline, breaching the service-level terms.",Contract
-train_public_criminal_009,"A suspect was identified through forensic evidence as the perpetrator of an assault causing grievous bodily harm.",Criminal
+train_public_criminal_009,A suspect was identified through forensic evidence as the perpetrator of an assault causing grievous bodily harm.,Criminal
 train_public_property_001,"A purchaser discovered undisclosed liens on a property after completion, which the seller had failed to disclose during the transaction.",Property
 train_public_criminal_014,"An individual was found in possession of controlled substances without a valid prescription, in quantities consistent with personal distribution.",Criminal
 train_public_criminal_016,"A person unlawfully entered a residential dwelling at night with intent to steal property, waking the occupants.",Criminal
 train_public_tort_015,"A building contractor installed faulty electrical wiring, leading to a fire that damaged adjacent properties.",Tort
 train_public_property_004,"Water from an upstream property consistently flooded a downstream property, damaging structures and land over multiple seasons.",Property
-train_public_property_008,"An easement dispute arose when a landowner blocked a pathway that had been used for access by adjoining owners for over twenty years.",Property
-train_public_contract_019,"A partnership agreement was violated when one partner withdrew capital contributions without notice or consent.",Contract
-train_public_criminal_012,"A suspect was identified through forensic evidence as the perpetrator of an assault causing grievous bodily harm.",Criminal
+train_public_property_008,An easement dispute arose when a landowner blocked a pathway that had been used for access by adjoining owners for over twenty years.,Property
+train_public_contract_019,A partnership agreement was violated when one partner withdrew capital contributions without notice or consent.,Contract
+train_public_criminal_012,A suspect was identified through forensic evidence as the perpetrator of an assault causing grievous bodily harm.,Criminal
 train_public_tort_008,"A driver was texting while operating a vehicle and rear-ended another car at a stoplight, causing whiplash injuries.",Tort
 train_public_property_018,"A landlord refused to return a security deposit after a tenant vacated, despite the premises being left in good condition per the inventory check.",Property
 train_public_contract_018,"An employment agreement was terminated before the agreed term without cause, in violation of the notice provisions of the contract.",Contract
@@ -50,7 +50,7 @@ train_public_tort_002,"A motorist ran a red light and collided with a pedestrian
 train_public_contract_008,"A software development contractor failed to deliver the agreed-upon system by the contractual deadline, breaching the service-level terms.",Contract
 train_public_property_016,"A tenant refused to vacate a premises after the lawful termination of the lease, requiring proceedings for possession.",Property
 train_public_tort_012,"A property owner failed to maintain clear walkways during winter, leading to a visitor slipping and sustaining injuries on the premises.",Tort
-train_public_contract_013,"A franchisee failed to pay the agreed-upon royalties under the franchise agreement for two consecutive quarters.",Contract
+train_public_contract_013,A franchisee failed to pay the agreed-upon royalties under the franchise agreement for two consecutive quarters.,Contract
 train_public_tort_014,"A motorist ran a red light and collided with a pedestrian crossing at a designated crosswalk, causing injuries requiring hospitalization.",Tort
 train_public_property_000,"A landlord refused to return a security deposit after a tenant vacated, despite the premises being left in good condition per the inventory check.",Property
 train_public_contract_006,"An employment agreement was terminated before the agreed term without cause, in violation of the notice provisions of the contract.",Contract
@@ -58,24 +58,44 @@ train_public_tort_016,"An employer failed to provide adequate safety equipment, 
 train_public_tort_019,"A company negligently discharged pollutants into a river, causing damage to nearby agricultural land and livestock.",Tort
 train_public_tort_009,"A manufacturer sold a defective product that caused injury to the consumer, who was using the product as intended.",Tort
 train_public_contract_000,"The lessee failed to pay monthly rent as stipulated in the lease agreement, remaining in arrears for 10 months despite repeated written demands.",Contract
-train_public_contract_004,"A partnership agreement was violated when one partner withdrew capital contributions without notice or consent.",Contract
+train_public_contract_004,A partnership agreement was violated when one partner withdrew capital contributions without notice or consent.,Contract
 train_public_property_002,"A landlord refused to return a security deposit after a tenant vacated, despite the premises being left in good condition per the inventory check.",Property
-train_public_criminal_008,"A group of individuals conspired to defraud investors in a scheme involving fictitious investment opportunities.",Criminal
+train_public_criminal_008,A group of individuals conspired to defraud investors in a scheme involving fictitious investment opportunities.,Criminal
 train_public_criminal_019,"A defendant was found to have distributed counterfeit currency, with evidence of possession of specialized printing equipment.",Criminal
 train_public_property_010,"A property owner's tree fell on a neighbor's house during a storm, raising questions of liability and boundary ownership.",Property
-train_public_criminal_018,"An individual unlawfully accessed a computer system without authorization and exfiltrated sensitive personal data.",Criminal
+train_public_criminal_018,An individual unlawfully accessed a computer system without authorization and exfiltrated sensitive personal data.,Criminal
 train_public_tort_018,"A manufacturer sold a defective product that caused injury to the consumer, who was using the product as intended.",Tort
 train_public_contract_016,"The construction contractor abandoned the project midway, in breach of the fixed-price construction contract.",Contract
-train_public_criminal_010,"A suspect was identified through forensic evidence as the perpetrator of an assault causing grievous bodily harm.",Criminal
+train_public_criminal_010,A suspect was identified through forensic evidence as the perpetrator of an assault causing grievous bodily harm.,Criminal
 train_public_property_015,"A homeowner constructed an extension without obtaining the required planning permission, in violation of local zoning regulations.",Property
 train_public_tort_010,"A motorist ran a red light and collided with a pedestrian crossing at a designated crosswalk, causing injuries requiring hospitalization.",Tort
-train_public_property_013,"An easement dispute arose when a landowner blocked a pathway that had been used for access by adjoining owners for over twenty years.",Property
+train_public_property_013,An easement dispute arose when a landowner blocked a pathway that had been used for access by adjoining owners for over twenty years.,Property
 train_public_tort_006,"A company negligently discharged pollutants into a river, causing damage to nearby agricultural land and livestock.",Tort
-train_public_tort_013,"A professional accountant provided negligent advice that caused their client significant financial losses.",Tort
-train_public_criminal_000,"A suspect was identified through forensic evidence as the perpetrator of an assault causing grievous bodily harm.",Criminal
+train_public_tort_013,A professional accountant provided negligent advice that caused their client significant financial losses.,Tort
+train_public_criminal_000,A suspect was identified through forensic evidence as the perpetrator of an assault causing grievous bodily harm.,Criminal
 train_public_property_006,"A tenant refused to vacate a premises after the lawful termination of the lease, requiring proceedings for possession.",Property
 train_public_property_012,"A tenant refused to vacate a premises after the lawful termination of the lease, requiring proceedings for possession.",Property
-train_public_property_014,"A boundary dispute arose over the ownership of a strip of land that had been used by one party for parking for a decade.",Property
-train_public_criminal_013,"An individual unlawfully accessed a computer system without authorization and exfiltrated sensitive personal data.",Criminal
-train_public_contract_010,"A partnership agreement was violated when one partner withdrew capital contributions without notice or consent.",Contract
-train_public_property_019,"A boundary dispute arose over the ownership of a strip of land that had been used by one party for parking for a decade.",Property
+train_public_property_014,A boundary dispute arose over the ownership of a strip of land that had been used by one party for parking for a decade.,Property
+train_public_criminal_013,An individual unlawfully accessed a computer system without authorization and exfiltrated sensitive personal data.,Criminal
+train_public_contract_010,A partnership agreement was violated when one partner withdrew capital contributions without notice or consent.,Contract
+train_public_property_019,A boundary dispute arose over the ownership of a strip of land that had been used by one party for parking for a decade.,Property
+train_public_contract_119,"A homeowner hired a roofer to replace a damaged roof for $8,000, but after the roofer completed only half the work and demanded full payment, the homeowner refused to pay until the entire job was finished.",Contract
+train_public_contract_120,"A homeowner sues a roofing company after the company installed a new roof but failed to complete the work, leaving the house exposed to rain, despite the homeowner having already paid the full contract price.",Contract
+train_public_contract_121,"A homeowner hired a roofer to replace their roof by a specific date, paid a deposit, but the roofer abandoned the project halfway through after being offered a better-paying job elsewhere.",Contract
+train_public_contract_122,"After a series of emails and a signed delivery schedule, GreenLeaf Landscaping agreed to supply 500 cubic yards of mulch to Oakwood Estates by May 1; when the mulch arrived two weeks late, Oakwood claimed the delay breached the contract and refused full payment.",Contract
+train_public_contract_123,"A graphic designer agreed to create a logo for a startup in exchange for $2,000, but after receiving half payment, the designer submitted a design that the client had explicitly rejected earlier, and then refused",Contract
+train_public_tort_124,"During a busy farmers' market, a vendor carelessly left his display crate protruding into the aisle, causing a shopper to trip and suffer a broken wrist.",Tort
+train_public_tort_125,"A homeowner slipped on an unmarked wet floor at a grocery store and suffered a fractured hip, alleging the store failed to warn customers of the hazard.",Tort
+train_public_tort_126,"During a routine maintenance check, a faulty elevator in a downtown office building suddenly plunged two floors, causing serious back injuries to a delivery driver who was inside at the time.",Tort
+train_public_tort_127,"A restaurant patron slipped on a freshly mopped floor that had no warning signs, fracturing their hip when they fell.",Tort
+train_public_tort_128,"A homeowner hired a tree removal service, but the crew negligently dropped a large branch onto the neighbor's roof, causing extensive damage.",Tort
+train_public_criminal_129,"During a heated argument at a bar, Marcus threw a glass bottle at another patron, striking him in the head and causing a deep laceration requiring stitches.",Criminal
+train_public_criminal_130,"After a dispute over a parking space escalated, a driver deliberately rammed their vehicle into another car, causing significant damage and resulting in charges of criminal mischief and assault.",Criminal
+train_public_criminal_131,"A night-shift worker assaulted his foreman with a wrench during a heated argument over a scheduling error, leading to charges of battery and assault with a deadly weapon.",Criminal
+train_public_criminal_132,"During a protest, a demonstrator threw a rock through the window of a city hall, shattering the glass and causing damage to a historic chandelier inside.",Criminal
+train_public_criminal_133,"During a heated altercation at a crowded bar, Mark Thompson deliberately shoved a glass into another patron's face, causing a deep gash that required emergency medical treatment.",Criminal
+train_public_property_134,"A homeowner discovered that their neighbor had built a fence extending three feet onto their land, blocking access to their backyard.",Property
+train_public_property_135,"A homeowner discovered that their neighbor had built a fence extending three feet onto their land, blocking access to their backyard.",Property
+train_public_property_136,"During a dispute over the boundary line between their adjoining farms, one landowner erected a fence that encroached three feet onto the neighbor's property, leading to a legal battle over trespass and ownership of the strip of land.",Property
+train_public_property_137,"A dispute arose between two neighbors who share a driveway when one began parking a large RV on the gravel strip, blocking the other's access to the garage. The judge must decide if the neighbor's long-term use of the shared space created an implied easement.",Property
+train_public_property_138,"A homeowner sued her neighbor after discovering the neighbor had built a fence three feet over the property line, encroaching on her yard and blocking access to her garden shed.",Property
