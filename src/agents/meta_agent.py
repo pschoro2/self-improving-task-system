@@ -125,9 +125,12 @@ class MetaAgent:
                    if split.usable_for_training or split.usable_for_model_selection]
         for name in allowed:
             split = self.manifest.splits[name]
-            parts.append(f"- {name}: {split.path}")
+            parts.append(f"- {name}: data/{split.path}")
             parts.append(f"  - labels_visible: {split.labels_visible}")
             parts.append(f"  - usable_for_training: {split.usable_for_training}")
+        parts.append("")
+        parts.append("All data paths are relative to the --dataset_dir you receive as a command-line argument.")
+        parts.append("For example, if --dataset_dir=/path/to/examples/law_classification, then train_public is at /path/to/examples/law_classification/data/train_public.csv")
         parts.append("")
 
         parts.append("# Constraints\n")
@@ -153,7 +156,8 @@ class MetaAgent:
         parts.append("Write a complete Python script named target_agent.py that:")
         parts.append("1. Parses --dataset_dir, --working_dir, and optionally --split_name from sys.argv")
         parts.append("   - If --split_name is provided, read data/<split_name>.csv from dataset_dir")
-        parts.append("   - Otherwise, default to dev_public.csv")
+        parts.append("   - Otherwise, default split_name to 'dev_public' and read data/dev_public.csv")
+        parts.append("   - IMPORTANT: all CSV files live under <dataset_dir>/data/ subdirectory")
         parts.append("2. Reads allowed data from dataset_dir")
         parts.append("3. Solves the task using the model via OpenAI-compatible API: "
                      f"The OpenAI client must be configured with "

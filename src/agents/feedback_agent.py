@@ -209,10 +209,9 @@ class FeedbackAgent:
 
         parts.append("# CRITICAL — Split Handling\n")
         parts.append("The target agent MUST accept --split_name argument and read from "
-                     "data/<split_name>.csv in the dataset_dir. Default to dev_public.csv "
-                     "if not provided. Each row has columns: id, text, label. Process ALL "
-                     "rows in that file — write one prediction per row to submission.csv "
-                     "with columns: id, prediction.\n")
+                     "<dataset_dir>/data/<split_name>.csv. Default to dev_public.csv "
+                     "if not provided. "
+                     "IMPORTANT: all CSV files live under the <dataset_dir>/data/ subdirectory.\n")
 
         return "\n".join(parts)
 
