@@ -1,0 +1,41 @@
+id,text,label
+dev_public_criminal_006,"A person made credible threats of violence against a public official through electronic communications, causing reasonable fear.",Criminal
+dev_public_property_005,"A homeowner constructed an extension without obtaining the required planning permission, in violation of local zoning regulations.",Property
+dev_public_tort_009,"An employer failed to provide adequate safety equipment, leading to a workplace injury that could have been prevented.",Tort
+dev_public_property_006,"An easement dispute arose when a landowner blocked a pathway that had been used for access by adjoining owners for over twenty years.",Property
+dev_public_property_009,"A boundary dispute arose over the ownership of a strip of land that had been used by one party for parking for a decade.",Property
+dev_public_contract_005,"The seller misrepresented the condition of the vehicle in the purchase agreement, which the buyer discovered after the sale was completed.",Contract
+dev_public_property_004,"A co-owner attempted to sell joint property without the consent of the other co-owners, raising questions of title and authority.",Property
+dev_public_criminal_003,"A suspect was identified through forensic evidence as the perpetrator of an assault causing grievous bodily harm.",Criminal
+dev_public_criminal_001,"A suspect was identified through forensic evidence as the perpetrator of an assault causing grievous bodily harm.",Criminal
+dev_public_tort_008,"A company negligently discharged pollutants into a river, causing damage to nearby agricultural land and livestock.",Tort
+dev_public_tort_002,"A doctor failed to obtain informed consent before performing a surgical procedure, resulting in complications for the patient.",Tort
+dev_public_contract_002,"A partnership agreement was violated when one partner withdrew capital contributions without notice or consent.",Contract
+dev_public_criminal_004,"Documents were found to contain forged signatures used to transfer funds from multiple victim accounts.",Criminal
+dev_public_contract_008,"A software development contractor failed to deliver the agreed-upon system by the contractual deadline, breaching the service-level terms.",Contract
+dev_public_property_007,"A neighbor erected a fence that encroached 3.3 feet onto the adjoining property, contrary to the established boundary survey.",Property
+dev_public_tort_003,"A doctor failed to obtain informed consent before performing a surgical procedure, resulting in complications for the patient.",Tort
+dev_public_criminal_000,"A group of individuals conspired to defraud investors in a scheme involving fictitious investment opportunities.",Criminal
+dev_public_tort_000,"A doctor failed to obtain informed consent before performing a surgical procedure, resulting in complications for the patient.",Tort
+dev_public_property_000,"A co-owner attempted to sell joint property without the consent of the other co-owners, raising questions of title and authority.",Property
+dev_public_criminal_008,"A person made credible threats of violence against a public official through electronic communications, causing reasonable fear.",Criminal
+dev_public_criminal_009,"An individual was caught operating a vehicle under the influence of alcohol, with a blood alcohol concentration above the legal limit.",Criminal
+dev_public_contract_004,"Party A failed to deliver goods as specified in the written agreement dated January 14, 2025, causing financial loss to Party B who had paid in advance.",Contract
+dev_public_property_003,"Water from an upstream property consistently flooded a downstream property, damaging structures and land over multiple seasons.",Property
+dev_public_contract_003,"Party A failed to deliver goods as specified in the written agreement dated September 23, 2021, causing financial loss to Party B who had paid in advance.",Contract
+dev_public_contract_007,"A software development contractor failed to deliver the agreed-upon system by the contractual deadline, breaching the service-level terms.",Contract
+dev_public_tort_007,"A company negligently discharged pollutants into a river, causing damage to nearby agricultural land and livestock.",Tort
+dev_public_contract_001,"A software development contractor failed to deliver the agreed-upon system by the contractual deadline, breaching the service-level terms.",Contract
+dev_public_property_002,"Water from an upstream property consistently flooded a downstream property, damaging structures and land over multiple seasons.",Property
+dev_public_tort_006,"A building contractor installed faulty electrical wiring, leading to a fire that damaged adjacent properties.",Tort
+dev_public_criminal_002,"An individual was found in possession of controlled substances without a valid prescription, in quantities consistent with personal distribution.",Criminal
+dev_public_property_008,"A landlord refused to return a security deposit after a tenant vacated, despite the premises being left in good condition per the inventory check.",Property
+dev_public_tort_001,"A property owner failed to maintain clear walkways during winter, leading to a visitor slipping and sustaining injuries on the premises.",Tort
+dev_public_tort_004,"A dog owner failed to control their animal, which attacked a neighbor in a public park causing injuries.",Tort
+dev_public_criminal_007,"A group of individuals conspired to defraud investors in a scheme involving fictitious investment opportunities.",Criminal
+dev_public_contract_006,"The insurer denied a claim that clearly fell within the coverage terms of the insurance policy, without providing a valid reason.",Contract
+dev_public_contract_000,"The insurer denied a claim that clearly fell within the coverage terms of the insurance policy, without providing a valid reason.",Contract
+dev_public_contract_009,"A franchisee failed to pay the agreed-upon royalties under the franchise agreement for two consecutive quarters.",Contract
+dev_public_tort_005,"A company negligently discharged pollutants into a river, causing damage to nearby agricultural land and livestock.",Tort
+dev_public_criminal_005,"A person unlawfully entered a residential dwelling at night with intent to steal property, waking the occupants.",Criminal
+dev_public_property_001,"A boundary dispute arose over the ownership of a strip of land that had been used by one party for parking for a decade.",Property

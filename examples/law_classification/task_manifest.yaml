@@ -1,0 +1,98 @@
+# Law Classification Task Manifest
+# ---------------------------------------------------------
+# Classify legal case descriptions into one of four categories:
+#   Contract, Tort, Criminal, Property
+#
+# This manifest defines the four canonical splits and the
+# evaluator roles with their access permissions.
+# ---------------------------------------------------------
+
+schema_version: "1.0"
+task_id: law_classification_example
+task_type: classification
+objective: maximize_accuracy
+primary_metric: accuracy
+description: >
+  Given a one-paragraph description of a legal case, classify it into
+  one of four categories: Contract, Tort, Criminal, or Property.
+  The agent should output one label per case.
+
+# --- Data splits ------------------------------------------------------
+splits:
+  train_public:
+    path: data/train_public.csv
+    labels_visible: true
+    usable_for_training: true
+    usable_for_model_selection: false
+
+  dev_public:
+    path: data/dev_public.csv
+    labels_visible: true
+    usable_for_training: false
+    usable_for_model_selection: true
+
+  feedback_hidden:
+    path: data/feedback_hidden.csv
+    labels_visible: false
+    usable_for_training: false
+    usable_for_model_selection: false
+    usable_for_limited_feedback: true
+
+  final_hidden:
+    path: data/final_hidden.csv
+    labels_visible: false
+    usable_for_training: false
+    usable_for_model_selection: false
+    usable_for_limited_feedback: false
+    usable_for_final_evaluation_only: true
+
+# --- Evaluators -------------------------------------------------------
+evaluators:
+  reward:
+    path: evaluators/reward.py
+    allowed_splits:
+      - train_public
+      - dev_public
+    description: >
+      Per-example accuracy reward for training rollouts.
+      Must only access train_public and dev_public labels.
+
+  dev_evaluate:
+    path: evaluators/dev_evaluate.py
+    allowed_splits:
+      - dev_public
+    description: >
+      Aggregate dev evaluation. Computes accuracy on dev_public only.
+      Used by the experiment judge for keep/revert/revise decisions.
+
+  final_evaluate:
+    path: evaluators/final_evaluate.py
+    allowed_splits:
+      - final_hidden
+    max_calls: 1
+    description: >
+      Final evaluation. Runs EXACTLY ONCE after freeze, on final_hidden.
+      Produces the final_score which is never fed back into the loop.
+
+# --- Output format ----------------------------------------------------
+output_format: csv
+submission_schema:
+  id: string
+  prediction: string  # one of: Contract, Tort, Criminal, Property
+
+# --- Governance -------------------------------------------------------
+governance:
+  allow_network: false
+  allow_external_data: false
+  max_generations: 10
+  sandbox_enabled: true
+  log_all_rollouts: true
+  forbid_freeform_training_code: true
+
+# --- Constraints ------------------------------------------------------
+constraints:
+  - The agent must classify each case into exactly one of the four categories.
+  - No external knowledge beyond the model is required.
+  - "Predictions must match one of: Contract, Tort, Criminal, Property (case-sensitive)."
+  - The agent must produce one prediction per input row.
+  - The agent must write its execution trace as agent_execution.json.

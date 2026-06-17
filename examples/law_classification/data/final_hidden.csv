@@ -1,0 +1,51 @@
+id,text,label
+final_hidden_criminal_003,"A person unlawfully entered a residential dwelling at night with intent to steal property, waking the occupants.",Criminal
+final_hidden_property_006,"A tenant refused to vacate a premises after the lawful termination of the lease, requiring proceedings for possession.",Property
+final_hidden_property_002,"A co-owner attempted to sell joint property without the consent of the other co-owners, raising questions of title and authority.",Property
+final_hidden_contract_012,"A supplier failed to deliver raw materials conforming to the quality specifications set out in the purchase order.",Contract
+final_hidden_criminal_005,"An individual was caught operating a vehicle under the influence of alcohol, with a blood alcohol concentration above the legal limit.",Criminal
+final_hidden_tort_011,"A motorist ran a red light and collided with a pedestrian crossing at a designated crosswalk, causing injuries requiring hospitalization.",Tort
+final_hidden_contract_009,"An employment agreement was terminated before the agreed term without cause, in violation of the notice provisions of the contract.",Contract
+final_hidden_tort_010,"A building contractor installed faulty electrical wiring, leading to a fire that damaged adjacent properties.",Tort
+final_hidden_contract_000,"A supplier failed to deliver raw materials conforming to the quality specifications set out in the purchase order.",Contract
+final_hidden_contract_008,"An employment agreement was terminated before the agreed term without cause, in violation of the notice provisions of the contract.",Contract
+final_hidden_contract_006,"A franchisee failed to pay the agreed-upon royalties under the franchise agreement for two consecutive quarters.",Contract
+final_hidden_property_005,"A boundary dispute arose over the ownership of a strip of land that had been used by one party for parking for a decade.",Property
+final_hidden_contract_004,"The lessee failed to pay monthly rent as stipulated in the lease agreement, remaining in arrears for 16 months despite repeated written demands.",Contract
+final_hidden_contract_007,"A software development contractor failed to deliver the agreed-upon system by the contractual deadline, breaching the service-level terms.",Contract
+final_hidden_tort_009,"An employer failed to provide adequate safety equipment, leading to a workplace injury that could have been prevented.",Tort
+final_hidden_tort_008,"A property owner failed to maintain clear walkways during winter, leading to a visitor slipping and sustaining injuries on the premises.",Tort
+final_hidden_tort_006,"A doctor failed to obtain informed consent before performing a surgical procedure, resulting in complications for the patient.",Tort
+final_hidden_criminal_007,"A suspect was identified through forensic evidence as the perpetrator of an assault causing grievous bodily harm.",Criminal
+final_hidden_contract_003,"A partnership agreement was violated when one partner withdrew capital contributions without notice or consent.",Contract
+final_hidden_property_008,"A property owner's tree fell on a neighbor's house during a storm, raising questions of liability and boundary ownership.",Property
+final_hidden_contract_010,"The seller misrepresented the condition of the vehicle in the purchase agreement, which the buyer discovered after the sale was completed.",Contract
+final_hidden_criminal_006,"A person made credible threats of violence against a public official through electronic communications, causing reasonable fear.",Criminal
+final_hidden_criminal_008,"A defendant was found to have distributed counterfeit currency, with evidence of possession of specialized printing equipment.",Criminal
+final_hidden_tort_012,"A manufacturer sold a defective product that caused injury to the consumer, who was using the product as intended.",Tort
+final_hidden_criminal_009,"An individual was caught operating a vehicle under the influence of alcohol, with a blood alcohol concentration above the legal limit.",Criminal
+final_hidden_tort_002,"An employer failed to provide adequate safety equipment, leading to a workplace injury that could have been prevented.",Tort
+final_hidden_criminal_000,"An individual was found in possession of controlled substances without a valid prescription, in quantities consistent with personal distribution.",Criminal
+final_hidden_property_007,"A co-owner attempted to sell joint property without the consent of the other co-owners, raising questions of title and authority.",Property
+final_hidden_tort_000,"A doctor failed to obtain informed consent before performing a surgical procedure, resulting in complications for the patient.",Tort
+final_hidden_tort_005,"A building contractor installed faulty electrical wiring, leading to a fire that damaged adjacent properties.",Tort
+final_hidden_property_003,"A co-owner attempted to sell joint property without the consent of the other co-owners, raising questions of title and authority.",Property
+final_hidden_property_001,"A purchaser discovered undisclosed liens on a property after completion, which the seller had failed to disclose during the transaction.",Property
+final_hidden_criminal_002,"An individual was caught operating a vehicle under the influence of alcohol, with a blood alcohol concentration above the legal limit.",Criminal
+final_hidden_criminal_004,"An individual was found in possession of controlled substances without a valid prescription, in quantities consistent with personal distribution.",Criminal
+final_hidden_contract_011,"A supplier failed to deliver raw materials conforming to the quality specifications set out in the purchase order.",Contract
+final_hidden_property_009,"A boundary dispute arose over the ownership of a strip of land that had been used by one party for parking for a decade.",Property
+final_hidden_tort_004,"A property owner failed to maintain clear walkways during winter, leading to a visitor slipping and sustaining injuries on the premises.",Tort
+final_hidden_property_004,"An easement dispute arose when a landowner blocked a pathway that had been used for access by adjoining owners for over twenty years.",Property
+final_hidden_criminal_011,"An individual was caught operating a vehicle under the influence of alcohol, with a blood alcohol concentration above the legal limit.",Criminal
+final_hidden_criminal_010,"A person unlawfully entered a residential dwelling at night with intent to steal property, waking the occupants.",Criminal
+final_hidden_tort_001,"A driver was texting while operating a vehicle and rear-ended another car at a stoplight, causing whiplash injuries.",Tort
+final_hidden_property_011,"A co-owner attempted to sell joint property without the consent of the other co-owners, raising questions of title and authority.",Property
+final_hidden_contract_001,"The insurer denied a claim that clearly fell within the coverage terms of the insurance policy, without providing a valid reason.",Contract
+final_hidden_tort_003,"A professional accountant provided negligent advice that caused their client significant financial losses.",Tort
+final_hidden_property_010,"Water from an upstream property consistently flooded a downstream property, damaging structures and land over multiple seasons.",Property
+final_hidden_tort_007,"A driver was texting while operating a vehicle and rear-ended another car at a stoplight, causing whiplash injuries.",Tort
+final_hidden_criminal_001,"A defendant was found to have distributed counterfeit currency, with evidence of possession of specialized printing equipment.",Criminal
+final_hidden_contract_002,"The insurer denied a claim that clearly fell within the coverage terms of the insurance policy, without providing a valid reason.",Contract
+final_hidden_property_000,"A property owner's tree fell on a neighbor's house during a storm, raising questions of liability and boundary ownership.",Property
+final_hidden_contract_005,"A supplier failed to deliver raw materials conforming to the quality specifications set out in the purchase order.",Contract
