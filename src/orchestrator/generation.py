@@ -185,6 +185,8 @@ class GenerationRunner:
                 cwd=str(gen_dir),
             )
 
+            # Ensure directory exists before writing logs
+            gen_dir.mkdir(parents=True, exist_ok=True)
             stdout_log = gen_dir / "stdout.log"
             stderr_log = gen_dir / "stderr.log"
             stdout_log.write_text(result.stdout)
