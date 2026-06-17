@@ -126,6 +126,8 @@ class FinalEvaluator:
                 cwd=str(final_dir),
             )
 
+            # Ensure directory exists before writing logs
+            final_dir.mkdir(parents=True, exist_ok=True)
             (final_dir / "target_agent_stdout.log").write_text(result.stdout)
             (final_dir / "target_agent_stderr.log").write_text(result.stderr)
             exit_code = result.returncode
