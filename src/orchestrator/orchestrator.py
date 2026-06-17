@@ -362,6 +362,12 @@ class Orchestrator:
         # Freeze the run (blocks further changes)
         self.run_manager.freeze_run()
 
+        # Run final evaluation ONCE
+        final_result = self.final_evaluator.freeze_and_evaluate(
+            run_dir=self.run_manager.run_dir,
+            best_gen_dir=self.best_gen_dir,
+        )
+
         # Record final dev score in audit + transfer gap (weakness W3 fix)
         transfer_gap = None
         final_score_for_gap = final_result.get("final_score")
@@ -386,12 +392,6 @@ class Orchestrator:
                 ),
             } if transfer_gap is not None else None,
         })
-
-        # Run final evaluation ONCE
-        final_result = self.final_evaluator.freeze_and_evaluate(
-            run_dir=self.run_manager.run_dir,
-            best_gen_dir=self.best_gen_dir,
-        )
 
         # Build reproduction bundle
         self._write_reproduction_bundle()
