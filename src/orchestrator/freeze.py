@@ -105,7 +105,7 @@ class FinalEvaluator:
         # --- Step 4: Run frozen agent on final_hidden ---
         # Use a working directory inside final/
         final_working = final_dir / "working"
-        final_working.mkdir(exist_ok=True)
+        final_working.mkdir(parents=True, exist_ok=True)
 
         dataset_dir = Path(self.manifest.base_dir)
         start_time = time.time()
